@@ -22,8 +22,7 @@ comparable across the two databases.
 .
 ├── figures/
 │   ├── woscc/          Figures derived from the WoSCC corpus (English labels)
-│   ├── cnki/           Figures derived from the CNKI corpus (Chinese labels)
-│   └── source/         Editable source files for Figures 1 and 10
+│   └── cnki/           Figures derived from the CNKI corpus (Chinese labels)
 ├── data/
 │   ├── woscc/          VOSviewer node tables, WoSCC corpus
 │   └── cnki/           VOSviewer node tables, CNKI corpus
@@ -33,7 +32,7 @@ comparable across the two databases.
 └── CITATION.cff
 ```
 
-Total size is approximately 47 MB, dominated by the full-resolution figure files.
+Total size is approximately 46.5 MB, dominated by the full-resolution figure files.
 
 ---
 
@@ -140,8 +139,6 @@ Paths are relative to the repository root.
 | `figures/woscc/keyword_cooccurrence_clustering_min5.png` | Keyword co-occurrence and clustering map, WoSCC | Fig. 7 | VOSviewer |
 | `figures/woscc/keyword_timezone_map.png` | Keyword time-zone map, WoSCC, 2015–2025 | Fig. 8 | CiteSpace |
 | `figures/woscc/keyword_burst_detection.html` | Top 25 keywords with the strongest citation bursts, WoSCC | Fig. 9 | CiteSpace |
-| `figures/source/fig01_research_flowchart.vsdx` | Flowchart of the bibliometric procedure (editable source) | Fig. 1 | Visio |
-| `figures/source/fig10_bpca_framework.vsdx` | BPCA four-dimensional collaborative ring (editable source) | Fig. 10 | Visio |
 
 ### Supplementary figures
 
