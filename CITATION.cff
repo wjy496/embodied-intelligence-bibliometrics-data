@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these figures or data, please cite the manuscript and this repository."
+title: "Figures and Data: Research Hotspots and Development Trends in Embodied Intelligence"
+abstract: >-
+  Figures, VOSviewer node-level data tables and raw bibliographic exports for a bibliometric
+  analysis of embodied intelligence based on 1,243 Web of Science Core Collection records and
+  413 CNKI records published between 2015 and 2025.
+type: dataset
+authors:
+  - name: "The Authors"
+version: 1.0.0
+date-released: "2026-11-30"
+license: CC-BY-4.0
+keywords:
+  - embodied intelligence
+  - bibliometrics
+  - science mapping
+  - VOSviewer
+  - CiteSpace
+  - BPCA framework
+references:
+  - type: article
+    title: "Research Hotspots and Development Trends in Embodied Intelligence: A Bibliometric Analysis"
+    authors:
+      - name: "The Authors"
+    status: submitted
