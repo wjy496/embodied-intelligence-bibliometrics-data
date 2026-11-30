@@ -1,0 +1,7 @@
+*.txt   -text
+*.tsv   -text
+
+*.png   binary
+*.jpg   binary
+*.vsdx  binary
+*.pdf   binary
